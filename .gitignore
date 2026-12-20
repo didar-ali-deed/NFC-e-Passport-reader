@@ -28,18 +28,19 @@ yarn-error.log*
 !.env.example
 
 # ================================
-# Android
+# Android generated files
 # ================================
 android/app/build/
 android/build/
 android/.gradle/
 android/.cxx/
+android/app/.cxx/
 android/local.properties
 *.keystore
 !debug.keystore
 
 # ================================
-# iOS
+# iOS generated files
 # ================================
 ios/build/
 ios/Pods/
@@ -54,6 +55,7 @@ ios/DerivedData/
 .idea/
 .vscode/
 *.iml
+.claude/settings.local.json
 
 # ================================
 # Testing
